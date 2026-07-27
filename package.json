@@ -1,0 +1,14 @@
+{
+  "name": "careconnect-hub-hms",
+  "version": "1.0.0",
+  "description": "CareConnect Hub Hospital Management System",
+  "scripts": {
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend"
+  },
+  "author": "CareConnect Hub Team",
+  "license": "MIT"
+}
